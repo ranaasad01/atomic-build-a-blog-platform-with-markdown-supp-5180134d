@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Syntax highlighting — GitHub Dark theme */
+.hljs {
+  background: #0d1117;
+  color: #e6edf3;
+}
+.hljs-comment,
+.hljs-punctuation {
+  color: #8b949e;
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-meta,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id {
+  color: #79c0ff;
+}
+.hljs-variable,
+.hljs-literal,
+.hljs-number,
+.hljs-doctag {
+  color: #79c0ff;
+}
+.hljs-params {
+  color: #e6edf3;
+}
+.hljs-function {
+  color: #d2a8ff;
+}
+.hljs-class .hljs-title,
+.hljs-title,
+.hljs-title.class_ {
+  color: #f0883e;
+}
+.hljs-strong {
+  font-weight: 700;
+  color: #e6edf3;
+}
+.hljs-code,
+.hljs-formula,
+.hljs-section,
+.hljs-name,
+.hljs-selector-tag {
+  color: #7ee787;
+}
+.hljs-deletion,
+.hljs-keyword,
+.hljs-property,
+.hljs-tag,
+.hljs-type {
+  color: #ff7b72;
+}
+.hljs-addition,
+.hljs-bullet,
+.hljs-quote,
+.hljs-string,
+.hljs-symbol,
+.hljs-regexp {
+  color: "#a5d6ff";
+}
+.hljs-built_in,
+.hljs-operator {
+  color: "#ffa657";
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f3f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #ced4da;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #adb5bd;
+}
+
+/* Table of contents active link */
+.toc-link-active {
+  @apply text-accent-600 font-medium;
+}
